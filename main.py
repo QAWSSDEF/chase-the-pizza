@@ -1,12 +1,12 @@
-def on_on_overlap(sprite, otherSprite):
-    info.change_score_by(1)
-    pizza.set_position(randint(0, scene.screen_width()),
-        randint(0, scene.screen_height()))
+def on_on_overla(sprite, otherSprite):
+    info.chane_score_by(1)
+    pizza.set_osition(randint(0, scene.screen_width()),
+        randint(0, scee.screen_height()))
     info.start_countdown(5)
-sprites.on_overlap(SpriteKind.player, SpriteKind.food, on_on_overlap)
+sprites.on_overlap(SpritKind.player, SpriteKind.food, on_on_overlap)
 
-pizza: Sprite = None
-scene.set_background_color(13)
+pizza: Sprie = None
+scene.set_background_clor(13)
 mySprite = sprites.create(img("""
         . . . . . . . . . . . . . . . .
         . . . . . . . . . . . . . . . .
